@@ -1,0 +1,25 @@
+{
+  "id": "industrial_chemicals_007",
+  "type": "industrial",
+  "sector": {
+    "id": "industrial_chemicals",
+    "industry": "Chemicals",
+    "label": "化工"
+  },
+  "level": 1,
+  "capacity": 100,
+  "capacityKind": "industrialCapacity",
+  "footprint": {
+    "width": 5,
+    "height": 3,
+    "tiles": 15
+  },
+  "floors": 4,
+  "location": {
+    "lat": 35.51581,
+    "lng": 139.782872
+  },
+  "sprite": "industrial_chemicals_007.png",
+  "facade": "industrial_chemicals_007_facade.jpg",
+  "createdAt": "2026-07-13T07:30:41.574Z"
+}

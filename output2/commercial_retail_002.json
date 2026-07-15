@@ -1,0 +1,25 @@
+{
+  "id": "commercial_retail_002",
+  "type": "commercial",
+  "sector": {
+    "id": "commercial_retail",
+    "industry": "Retail",
+    "label": "零售"
+  },
+  "level": 1,
+  "capacity": 8,
+  "capacityKind": "commercialCapacity",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 2,
+  "location": {
+    "lat": 35.300164,
+    "lng": 138.933207
+  },
+  "sprite": "commercial_retail_002.png",
+  "facade": "commercial_retail_002_facade.jpg",
+  "createdAt": "2026-07-13T09:59:01.136Z"
+}

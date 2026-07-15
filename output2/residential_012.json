@@ -1,0 +1,21 @@
+{
+  "id": "residential_012",
+  "type": "residential",
+  "sector": null,
+  "level": 1,
+  "capacity": 12,
+  "capacityKind": "populationCapacity",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 2,
+  "location": {
+    "lat": 35.489616,
+    "lng": 139.608435
+  },
+  "sprite": "residential_012.png",
+  "facade": "residential_012_facade.jpg",
+  "createdAt": "2026-07-13T07:33:01.398Z"
+}

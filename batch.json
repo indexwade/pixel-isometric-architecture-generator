@@ -1,0 +1,6 @@
+[
+  { "name": "daisho",  "archetype": "jp_corner_shop" },
+  { "name": "office",  "archetype": "office" },
+  { "name": "house",   "archetype": "house" },
+  { "name": "tower",   "archetype": "tower" }
+]

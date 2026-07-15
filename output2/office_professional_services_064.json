@@ -1,0 +1,25 @@
+{
+  "id": "office_professional_services_064",
+  "type": "office",
+  "sector": {
+    "id": "office_civil_engineering",
+    "industry": "CivilEngineering",
+    "label": "土木工程与承包"
+  },
+  "level": 1,
+  "capacity": 15,
+  "capacityKind": "jobs",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 3,
+  "location": {
+    "lat": 35.603457,
+    "lng": 139.740815
+  },
+  "sprite": "office_professional_services_064.png",
+  "facade": "office_professional_services_064_facade.jpg",
+  "createdAt": "2026-07-13T09:24:12.328Z"
+}

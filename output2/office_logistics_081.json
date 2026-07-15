@@ -1,0 +1,25 @@
+{
+  "id": "office_logistics_081",
+  "type": "office",
+  "sector": {
+    "id": "office_logistics",
+    "industry": "LogisticsServices",
+    "label": "物流管理"
+  },
+  "level": 1,
+  "capacity": 15,
+  "capacityKind": "jobs",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 6,
+  "location": {
+    "lat": 35.608708,
+    "lng": 139.747167
+  },
+  "sprite": "office_logistics_081.png",
+  "facade": "office_logistics_081_facade.jpg",
+  "createdAt": "2026-07-13T09:42:59.474Z"
+}

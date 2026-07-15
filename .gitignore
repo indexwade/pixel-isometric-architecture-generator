@@ -1,0 +1,17 @@
+# --- secrets: never commit ---
+.gemini_key
+.maps_key
+
+# --- python cache ---
+__pycache__/
+*.pyc
+
+# --- generated media (regenerable) ---
+out/
+out_osm/
+sv/
+renders/
+*.raw.png
+
+# NOTE: isopixel.html and gen_gemini.py currently contain hard-coded API keys.
+# Rotate those keys and move them to env/.key files before making this repo public.

@@ -1,0 +1,25 @@
+{
+  "id": "office_banking_072",
+  "type": "office",
+  "sector": {
+    "id": "office_banking",
+    "industry": "Banking",
+    "label": "银行金融"
+  },
+  "level": 3,
+  "capacity": 90,
+  "capacityKind": "jobs",
+  "footprint": {
+    "width": 3,
+    "height": 3,
+    "tiles": 9
+  },
+  "floors": 14,
+  "location": {
+    "lat": 35.608708,
+    "lng": 139.747167
+  },
+  "sprite": "office_banking_072.png",
+  "facade": "office_banking_072_facade.jpg",
+  "createdAt": "2026-07-13T09:35:56.209Z"
+}

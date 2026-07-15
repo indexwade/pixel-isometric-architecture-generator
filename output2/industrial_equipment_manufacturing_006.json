@@ -1,0 +1,25 @@
+{
+  "id": "industrial_equipment_manufacturing_006",
+  "type": "industrial",
+  "sector": {
+    "id": "industrial_equipment_manufacturing",
+    "industry": "LightManufacturing",
+    "label": "设备制造"
+  },
+  "level": 2,
+  "capacity": 300,
+  "capacityKind": "industrialCapacity",
+  "footprint": {
+    "width": 5,
+    "height": 3,
+    "tiles": 15
+  },
+  "floors": 5,
+  "location": {
+    "lat": 35.58791,
+    "lng": 139.765932
+  },
+  "sprite": "industrial_equipment_manufacturing_006.png",
+  "facade": "industrial_equipment_manufacturing_006_facade.jpg",
+  "createdAt": "2026-07-13T07:26:20.892Z"
+}

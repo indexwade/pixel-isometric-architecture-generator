@@ -1,0 +1,25 @@
+{
+  "id": "industrial_traditional_manufacturing_002",
+  "type": "industrial",
+  "sector": {
+    "id": "industrial_traditional_manufacturing",
+    "industry": "LightManufacturing",
+    "label": "轻型制造"
+  },
+  "level": 1,
+  "capacity": 3,
+  "capacityKind": "industrialCapacity",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 1,
+  "location": {
+    "lat": 35.300164,
+    "lng": 138.933207
+  },
+  "sprite": "industrial_traditional_manufacturing_002.png",
+  "facade": "industrial_traditional_manufacturing_002_facade.jpg",
+  "createdAt": "2026-07-13T09:57:07.346Z"
+}

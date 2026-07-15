@@ -1,0 +1,25 @@
+{
+  "id": "office_university_075",
+  "type": "office",
+  "sector": {
+    "id": "office_university",
+    "industry": "University",
+    "label": "大学与科研"
+  },
+  "level": 2,
+  "capacity": 30,
+  "capacityKind": "jobs",
+  "footprint": {
+    "width": 2,
+    "height": 3,
+    "tiles": 6
+  },
+  "floors": 3,
+  "location": {
+    "lat": 35.608708,
+    "lng": 139.747167
+  },
+  "sprite": "office_university_075.png",
+  "facade": "office_university_075_facade.jpg",
+  "createdAt": "2026-07-13T09:37:35.777Z"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "commercial_leisure_entertainment_005",
+  "type": "commercial",
+  "sector": {
+    "id": "commercial_leisure_entertainment",
+    "industry": "Entertainment",
+    "label": "休闲娱乐"
+  },
+  "level": 1,
+  "capacity": 8,
+  "capacityKind": "commercialCapacity",
+  "footprint": {
+    "width": 2,
+    "height": 2,
+    "tiles": 4
+  },
+  "floors": 1,
+  "location": {
+    "lat": 35.300013,
+    "lng": 138.938545
+  },
+  "sprite": "commercial_leisure_entertainment_005.png",
+  "facade": "commercial_leisure_entertainment_005_facade.jpg",
+  "createdAt": "2026-07-13T10:15:31.311Z"
+}

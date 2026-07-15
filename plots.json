@@ -1,0 +1,4334 @@
+[
+  {
+    "name": "b008",
+    "tile": [
+      0,
+      6
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 17,
+    "d_m": 4,
+    "ll": [
+      35.713205,
+      139.796648
+    ],
+    "floors": 2,
+    "rot_deg": 266.3,
+    "source": "osm:estimated",
+    "building": "retail"
+  },
+  {
+    "name": "b009",
+    "tile": [
+      10,
+      16
+    ],
+    "w": 3,
+    "d": 3,
+    "w_m": 17,
+    "d_m": 16,
+    "ll": [
+      35.713745,
+      139.797318
+    ],
+    "floors": 2,
+    "rot_deg": 174.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b010",
+    "tile": [
+      -18,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 7,
+    "ll": [
+      35.712319,
+      139.795484
+    ],
+    "floors": 2,
+    "rot_deg": -9.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b012",
+    "tile": [
+      -6,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 4,
+    "ll": [
+      35.7129,
+      139.796226
+    ],
+    "floors": 2,
+    "rot_deg": 89.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b014",
+    "tile": [
+      -5,
+      1
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712969,
+      139.796302
+    ],
+    "floors": 2,
+    "rot_deg": -4.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b015",
+    "tile": [
+      -10,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712913,
+      139.796005
+    ],
+    "floors": 2,
+    "rot_deg": -89.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b017",
+    "tile": [
+      -5,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 6,
+    "ll": [
+      35.713057,
+      139.796304
+    ],
+    "floors": 2,
+    "rot_deg": 86.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b018",
+    "tile": [
+      -6,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 3,
+    "ll": [
+      35.712905,
+      139.796263
+    ],
+    "floors": 2,
+    "rot_deg": -90.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b019",
+    "tile": [
+      -8,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.712917,
+      139.796124
+    ],
+    "floors": 2,
+    "rot_deg": -88.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b020",
+    "tile": [
+      -9,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 5,
+    "ll": [
+      35.712901,
+      139.796076
+    ],
+    "floors": 2,
+    "rot_deg": -89.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b021",
+    "tile": [
+      -7,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 3,
+    "ll": [
+      35.712907,
+      139.796161
+    ],
+    "floors": 2,
+    "rot_deg": -89.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b022",
+    "tile": [
+      -5,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.71292,
+      139.796302
+    ],
+    "floors": 2,
+    "rot_deg": 89.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b023",
+    "tile": [
+      -11,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.712916,
+      139.795948
+    ],
+    "floors": 2,
+    "rot_deg": 269.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b024",
+    "tile": [
+      -12,
+      1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 8,
+    "ll": [
+      35.712943,
+      139.795866
+    ],
+    "floors": 2,
+    "rot_deg": 177.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b025",
+    "tile": [
+      -4,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 3,
+    "ll": [
+      35.712662,
+      139.796366
+    ],
+    "floors": 2,
+    "rot_deg": 176.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b026",
+    "tile": [
+      -8,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 5,
+    "ll": [
+      35.712699,
+      139.796134
+    ],
+    "floors": 2,
+    "rot_deg": 83.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b027",
+    "tile": [
+      -8,
+      -6
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 17,
+    "d_m": 10,
+    "ll": [
+      35.712558,
+      139.796144
+    ],
+    "floors": 2,
+    "rot_deg": 86.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b028",
+    "tile": [
+      -7,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.7127,
+      139.796208
+    ],
+    "floors": 2,
+    "rot_deg": 266.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b029",
+    "tile": [
+      -10,
+      -3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 8,
+    "ll": [
+      35.712738,
+      139.795977
+    ],
+    "floors": 2,
+    "rot_deg": 83.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b030",
+    "tile": [
+      -4,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.712699,
+      139.796369
+    ],
+    "floors": 2,
+    "rot_deg": -4.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b031",
+    "tile": [
+      -7,
+      -2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 6,
+    "ll": [
+      35.712768,
+      139.7962
+    ],
+    "floors": 2,
+    "rot_deg": 87.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b032",
+    "tile": [
+      -10,
+      -5
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 9,
+    "ll": [
+      35.712608,
+      139.795967
+    ],
+    "floors": 2,
+    "rot_deg": 83.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b033",
+    "tile": [
+      -5,
+      -6
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 19,
+    "d_m": 8,
+    "ll": [
+      35.712568,
+      139.79632
+    ],
+    "floors": 2,
+    "rot_deg": -94.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b034",
+    "tile": [
+      -4,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712753,
+      139.796376
+    ],
+    "floors": 2,
+    "rot_deg": 84.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b035",
+    "tile": [
+      -9,
+      -6
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 7,
+    "ll": [
+      35.712562,
+      139.79604
+    ],
+    "floors": 2,
+    "rot_deg": -94.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b036",
+    "tile": [
+      -6,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 7,
+    "ll": [
+      35.712696,
+      139.796276
+    ],
+    "floors": 2,
+    "rot_deg": -3.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b037",
+    "tile": [
+      -6,
+      -6
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 18,
+    "d_m": 4,
+    "ll": [
+      35.712551,
+      139.796246
+    ],
+    "floors": 2,
+    "rot_deg": -94.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b038",
+    "tile": [
+      -6,
+      -2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.712768,
+      139.796266
+    ],
+    "floors": 2,
+    "rot_deg": -95.6,
+    "source": "osm:estimated",
+    "building": "retail"
+  },
+  {
+    "name": "b039",
+    "tile": [
+      -5,
+      -2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.71277,
+      139.79631
+    ],
+    "floors": 2,
+    "rot_deg": -96.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b040",
+    "tile": [
+      -12,
+      -5
+    ],
+    "w": 5,
+    "d": 3,
+    "w_m": 29,
+    "d_m": 17,
+    "ll": [
+      35.71263,
+      139.795826
+    ],
+    "floors": 2,
+    "rot_deg": -97.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "浅草不動尊",
+    "tile": [
+      -4,
+      15
+    ],
+    "w": 4,
+    "d": 4,
+    "w_m": 26,
+    "d_m": 22,
+    "ll": [
+      35.71372,
+      139.796402
+    ],
+    "floors": 2,
+    "rot_deg": 265.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "時の鐘",
+    "tile": [
+      11,
+      9
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 7,
+    "ll": [
+      35.713377,
+      139.797406
+    ],
+    "floors": 2,
+    "rot_deg": 152.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "弁天堂",
+    "tile": [
+      13,
+      9
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 13,
+    "d_m": 11,
+    "ll": [
+      35.713409,
+      139.797523
+    ],
+    "floors": 2,
+    "rot_deg": -104.5,
+    "source": "osm:estimated",
+    "building": "shrine"
+  },
+  {
+    "name": "旅館浅草指月",
+    "tile": [
+      -10,
+      -9
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 14,
+    "d_m": 13,
+    "ll": [
+      35.712405,
+      139.796011
+    ],
+    "floors": 2,
+    "rot_deg": 171.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b047",
+    "tile": [
+      -5,
+      -10
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 12,
+    "d_m": 10,
+    "ll": [
+      35.712379,
+      139.79631
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b048",
+    "tile": [
+      -14,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 7,
+    "ll": [
+      35.712465,
+      139.795748
+    ],
+    "floors": 2,
+    "rot_deg": -8.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b049",
+    "tile": [
+      -7,
+      -10
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 7,
+    "ll": [
+      35.71238,
+      139.796208
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b050",
+    "tile": [
+      -8,
+      -9
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 5,
+    "ll": [
+      35.712388,
+      139.796135
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b051",
+    "tile": [
+      -12,
+      -9
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 16,
+    "d_m": 12,
+    "ll": [
+      35.712412,
+      139.795856
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b052",
+    "tile": [
+      -6,
+      -17
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 12,
+    "d_m": 10,
+    "ll": [
+      35.71196,
+      139.796247
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b053",
+    "tile": [
+      -15,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 3,
+    "ll": [
+      35.712106,
+      139.795682
+    ],
+    "floors": 2,
+    "rot_deg": -8.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b054",
+    "tile": [
+      -7,
+      -15
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 11,
+    "d_m": 10,
+    "ll": [
+      35.712103,
+      139.796162
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b055",
+    "tile": [
+      -12,
+      -14
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 3,
+    "ll": [
+      35.712171,
+      139.795869
+    ],
+    "floors": 2,
+    "rot_deg": -8.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b056",
+    "tile": [
+      -14,
+      -14
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 2,
+    "ll": [
+      35.712171,
+      139.795691
+    ],
+    "floors": 2,
+    "rot_deg": 171.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b057",
+    "tile": [
+      -5,
+      -16
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 5,
+    "ll": [
+      35.712029,
+      139.796296
+    ],
+    "floors": 2,
+    "rot_deg": -8.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b058",
+    "tile": [
+      -5,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 6,
+    "ll": [
+      35.712088,
+      139.796298
+    ],
+    "floors": 2,
+    "rot_deg": -98.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b059",
+    "tile": [
+      -10,
+      -17
+    ],
+    "w": 5,
+    "d": 2,
+    "w_m": 28,
+    "d_m": 11,
+    "ll": [
+      35.711987,
+      139.796013
+    ],
+    "floors": 2,
+    "rot_deg": 171.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b060",
+    "tile": [
+      -15,
+      -16
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 11,
+    "d_m": 10,
+    "ll": [
+      35.712026,
+      139.795681
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b061",
+    "tile": [
+      -9,
+      -15
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 5,
+    "ll": [
+      35.712108,
+      139.796063
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b062",
+    "tile": [
+      -12,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 5,
+    "ll": [
+      35.712115,
+      139.795868
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b063",
+    "tile": [
+      -14,
+      -14
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712139,
+      139.795703
+    ],
+    "floors": 2,
+    "rot_deg": -8.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b064",
+    "tile": [
+      -6,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.712109,
+      139.796246
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b065",
+    "tile": [
+      -12,
+      -17
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 5,
+    "ll": [
+      35.712006,
+      139.795856
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b066",
+    "tile": [
+      -11,
+      -15
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 5,
+    "ll": [
+      35.71211,
+      139.795933
+    ],
+    "floors": 2,
+    "rot_deg": 81.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b067",
+    "tile": [
+      -13,
+      -16
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 6,
+    "ll": [
+      35.712015,
+      139.795777
+    ],
+    "floors": 2,
+    "rot_deg": -98.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b068",
+    "tile": [
+      -14,
+      -14
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 17,
+    "d_m": 13,
+    "ll": [
+      35.712145,
+      139.795754
+    ],
+    "floors": 2,
+    "rot_deg": -8.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b069",
+    "tile": [
+      12,
+      -7
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 20,
+    "d_m": 13,
+    "ll": [
+      35.712543,
+      139.797473
+    ],
+    "floors": 2,
+    "rot_deg": 175.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b070",
+    "tile": [
+      5,
+      -12
+    ],
+    "w": 3,
+    "d": 3,
+    "w_m": 19,
+    "d_m": 16,
+    "ll": [
+      35.712276,
+      139.796968
+    ],
+    "floors": 2,
+    "rot_deg": 266.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b071",
+    "tile": [
+      1,
+      -14
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 7,
+    "ll": [
+      35.712166,
+      139.796692
+    ],
+    "floors": 2,
+    "rot_deg": -7.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b072",
+    "tile": [
+      11,
+      -4
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712666,
+      139.797353
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b073",
+    "tile": [
+      14,
+      -9
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 19,
+    "d_m": 8,
+    "ll": [
+      35.712422,
+      139.797598
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b074",
+    "tile": [
+      1,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 6,
+    "ll": [
+      35.712293,
+      139.796697
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b075",
+    "tile": [
+      -6,
+      -13
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 6,
+    "ll": [
+      35.712223,
+      139.796262
+    ],
+    "floors": 2,
+    "rot_deg": -7.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b076",
+    "tile": [
+      6,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 5,
+    "ll": [
+      35.712073,
+      139.797016
+    ],
+    "floors": 2,
+    "rot_deg": 176.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b077",
+    "tile": [
+      6,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712446,
+      139.797055
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b078",
+    "tile": [
+      0,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.712006,
+      139.796638
+    ],
+    "floors": 2,
+    "rot_deg": 173.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b079",
+    "tile": [
+      16,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 6,
+    "ll": [
+      35.713038,
+      139.797707
+    ],
+    "floors": 2,
+    "rot_deg": 167.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b080",
+    "tile": [
+      5,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 3,
+    "ll": [
+      35.712073,
+      139.79696
+    ],
+    "floors": 2,
+    "rot_deg": 83.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b081",
+    "tile": [
+      15,
+      -8
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 4,
+    "ll": [
+      35.712478,
+      139.797632
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b082",
+    "tile": [
+      -17,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.712008,
+      139.7955
+    ],
+    "floors": 2,
+    "rot_deg": 172.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b083",
+    "tile": [
+      2,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712731,
+      139.796811
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b084",
+    "tile": [
+      12,
+      -1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 6,
+    "ll": [
+      35.712835,
+      139.797423
+    ],
+    "floors": 2,
+    "rot_deg": 82.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b085",
+    "tile": [
+      -18,
+      -16
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 6,
+    "ll": [
+      35.712053,
+      139.795483
+    ],
+    "floors": 2,
+    "rot_deg": 172.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b086",
+    "tile": [
+      5,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.712454,
+      139.796994
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b087",
+    "tile": [
+      13,
+      -12
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 8,
+    "ll": [
+      35.712231,
+      139.797531
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b088",
+    "tile": [
+      5,
+      -7
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.712517,
+      139.796999
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b090",
+    "tile": [
+      15,
+      1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 8,
+    "ll": [
+      35.712964,
+      139.797672
+    ],
+    "floors": 2,
+    "rot_deg": 167.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b091",
+    "tile": [
+      8,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 5,
+    "ll": [
+      35.712301,
+      139.797212
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b092",
+    "tile": [
+      -7,
+      -12
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 3,
+    "ll": [
+      35.712265,
+      139.796194
+    ],
+    "floors": 2,
+    "rot_deg": -97.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b093",
+    "tile": [
+      1,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 3,
+    "ll": [
+      35.711991,
+      139.796699
+    ],
+    "floors": 2,
+    "rot_deg": -97.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b094",
+    "tile": [
+      11,
+      -16
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.71202,
+      139.797387
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b095",
+    "tile": [
+      1,
+      -6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.712577,
+      139.796695
+    ],
+    "floors": 2,
+    "rot_deg": -3.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b096",
+    "tile": [
+      5,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.712117,
+      139.79695
+    ],
+    "floors": 2,
+    "rot_deg": -6.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b097",
+    "tile": [
+      14,
+      -14
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 3,
+    "ll": [
+      35.712136,
+      139.797599
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b098",
+    "tile": [
+      2,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.71273,
+      139.796775
+    ],
+    "floors": 2,
+    "rot_deg": 86.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b099",
+    "tile": [
+      14,
+      -11
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 17,
+    "d_m": 4,
+    "ll": [
+      35.712282,
+      139.797573
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b100",
+    "tile": [
+      6,
+      -7
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.712507,
+      139.797074
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b101",
+    "tile": [
+      10,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 8,
+    "ll": [
+      35.712293,
+      139.797304
+    ],
+    "floors": 2,
+    "rot_deg": 266.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b102",
+    "tile": [
+      9,
+      -8
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 10,
+    "d_m": 10,
+    "ll": [
+      35.712448,
+      139.797273
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b103",
+    "tile": [
+      3,
+      -6
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 9,
+    "ll": [
+      35.712563,
+      139.796827
+    ],
+    "floors": 2,
+    "rot_deg": 266.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b104",
+    "tile": [
+      -8,
+      -12
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 5,
+    "ll": [
+      35.712253,
+      139.796133
+    ],
+    "floors": 2,
+    "rot_deg": 82.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b105",
+    "tile": [
+      3,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 4,
+    "ll": [
+      35.712007,
+      139.796846
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b106",
+    "tile": [
+      1,
+      -16
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.712049,
+      139.796709
+    ],
+    "floors": 2,
+    "rot_deg": -97.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b107",
+    "tile": [
+      12,
+      -17
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 5,
+    "ll": [
+      35.711992,
+      139.797468
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b108",
+    "tile": [
+      1,
+      -7
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.71253,
+      139.796706
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b109",
+    "tile": [
+      9,
+      -1
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 5,
+    "ll": [
+      35.712851,
+      139.797228
+    ],
+    "floors": 2,
+    "rot_deg": 264.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b110",
+    "tile": [
+      9,
+      -4
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 16,
+    "d_m": 9,
+    "ll": [
+      35.712659,
+      139.79727
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b111",
+    "tile": [
+      4,
+      -8
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 6,
+    "ll": [
+      35.71249,
+      139.796922
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b112",
+    "tile": [
+      1,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.712746,
+      139.796738
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b113",
+    "tile": [
+      6,
+      -14
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712139,
+      139.797028
+    ],
+    "floors": 2,
+    "rot_deg": -93.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b114",
+    "tile": [
+      3,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 5,
+    "ll": [
+      35.712107,
+      139.796853
+    ],
+    "floors": 2,
+    "rot_deg": -93.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b115",
+    "tile": [
+      3,
+      -11
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 4,
+    "ll": [
+      35.712324,
+      139.796868
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b116",
+    "tile": [
+      14,
+      -1
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 4,
+    "ll": [
+      35.712822,
+      139.797564
+    ],
+    "floors": 2,
+    "rot_deg": 82.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b117",
+    "tile": [
+      -12,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.712293,
+      139.79584
+    ],
+    "floors": 6,
+    "rot_deg": -7.8,
+    "source": "osm:levels",
+    "building": "yes"
+  },
+  {
+    "name": "b118",
+    "tile": [
+      9,
+      -17
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 5,
+    "ll": [
+      35.711996,
+      139.797253
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b119",
+    "tile": [
+      11,
+      -9
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 5,
+    "ll": [
+      35.712441,
+      139.797367
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b120",
+    "tile": [
+      -9,
+      -11
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 10,
+    "d_m": 9,
+    "ll": [
+      35.712281,
+      139.796037
+    ],
+    "floors": 2,
+    "rot_deg": -97.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b121",
+    "tile": [
+      2,
+      -16
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 2,
+    "ll": [
+      35.712038,
+      139.796814
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b122",
+    "tile": [
+      1,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 7,
+    "ll": [
+      35.712484,
+      139.796686
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b123",
+    "tile": [
+      9,
+      -13
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 3,
+    "ll": [
+      35.712193,
+      139.797222
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b124",
+    "tile": [
+      -17,
+      -14
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 4,
+    "ll": [
+      35.712138,
+      139.795496
+    ],
+    "floors": 2,
+    "rot_deg": -7.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b125",
+    "tile": [
+      4,
+      -6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 5,
+    "ll": [
+      35.712564,
+      139.796928
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b126",
+    "tile": [
+      3,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 4,
+    "ll": [
+      35.71247,
+      139.796855
+    ],
+    "floors": 2,
+    "rot_deg": 86.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b127",
+    "tile": [
+      15,
+      -13
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 7,
+    "ll": [
+      35.712211,
+      139.797642
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b128",
+    "tile": [
+      3,
+      -10
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712342,
+      139.796826
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b129",
+    "tile": [
+      -5,
+      -11
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 6,
+    "ll": [
+      35.712281,
+      139.796295
+    ],
+    "floors": 2,
+    "rot_deg": -7.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b130",
+    "tile": [
+      1,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.712099,
+      139.796711
+    ],
+    "floors": 2,
+    "rot_deg": -97.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b131",
+    "tile": [
+      10,
+      -16
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 2,
+    "ll": [
+      35.712051,
+      139.797307
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b132",
+    "tile": [
+      17,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 3,
+    "ll": [
+      35.713071,
+      139.797748
+    ],
+    "floors": 2,
+    "rot_deg": 167.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b133",
+    "tile": [
+      12,
+      -9
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 5,
+    "ll": [
+      35.712438,
+      139.797435
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b134",
+    "tile": [
+      4,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.712718,
+      139.796892
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b135",
+    "tile": [
+      15,
+      -6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 6,
+    "ll": [
+      35.712579,
+      139.79764
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b136",
+    "tile": [
+      -11,
+      -12
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 5,
+    "ll": [
+      35.712277,
+      139.795937
+    ],
+    "floors": 2,
+    "rot_deg": 82.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b137",
+    "tile": [
+      2,
+      -15
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 2,
+    "ll": [
+      35.712068,
+      139.796813
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b138",
+    "tile": [
+      9,
+      -12
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 3,
+    "ll": [
+      35.712227,
+      139.797228
+    ],
+    "floors": 2,
+    "rot_deg": 176.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b139",
+    "tile": [
+      6,
+      -5
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 4,
+    "ll": [
+      35.712633,
+      139.797038
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b140",
+    "tile": [
+      2,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 4,
+    "ll": [
+      35.71247,
+      139.796799
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b141",
+    "tile": [
+      15,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 2,
+    "ll": [
+      35.712102,
+      139.797631
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b142",
+    "tile": [
+      2,
+      -13
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.71218,
+      139.796814
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b143",
+    "tile": [
+      6,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 6,
+    "ll": [
+      35.712329,
+      139.797015
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b144",
+    "tile": [
+      1,
+      -10
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 6,
+    "ll": [
+      35.712346,
+      139.796733
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b145",
+    "tile": [
+      4,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 2,
+    "ll": [
+      35.712076,
+      139.796929
+    ],
+    "floors": 2,
+    "rot_deg": 83.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b146",
+    "tile": [
+      0,
+      -15
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 6,
+    "ll": [
+      35.712074,
+      139.79665
+    ],
+    "floors": 2,
+    "rot_deg": 82.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b147",
+    "tile": [
+      -18,
+      -13
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 7,
+    "ll": [
+      35.712197,
+      139.795475
+    ],
+    "floors": 2,
+    "rot_deg": 172.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b148",
+    "tile": [
+      3,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.712733,
+      139.796854
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b149",
+    "tile": [
+      12,
+      -14
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 4,
+    "ll": [
+      35.712163,
+      139.79745
+    ],
+    "floors": 2,
+    "rot_deg": 86.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b150",
+    "tile": [
+      15,
+      -5
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 3,
+    "ll": [
+      35.712641,
+      139.797627
+    ],
+    "floors": 2,
+    "rot_deg": 86.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b151",
+    "tile": [
+      2,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.712111,
+      139.7968
+    ],
+    "floors": 2,
+    "rot_deg": 266.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b152",
+    "tile": [
+      15,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712,
+      139.797618
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b153",
+    "tile": [
+      15,
+      0
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 16,
+    "d_m": 6,
+    "ll": [
+      35.712886,
+      139.797639
+    ],
+    "floors": 2,
+    "rot_deg": -12.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b154",
+    "tile": [
+      -17,
+      -15
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 2,
+    "ll": [
+      35.712105,
+      139.795489
+    ],
+    "floors": 2,
+    "rot_deg": -7.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b155",
+    "tile": [
+      6,
+      -6
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 7,
+    "ll": [
+      35.712569,
+      139.797036
+    ],
+    "floors": 2,
+    "rot_deg": 176.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b157",
+    "tile": [
+      3,
+      -12
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 7,
+    "ll": [
+      35.712255,
+      139.796852
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b158",
+    "tile": [
+      2,
+      -17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 3,
+    "ll": [
+      35.712009,
+      139.796793
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b159",
+    "tile": [
+      9,
+      -16
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 6,
+    "ll": [
+      35.712041,
+      139.797242
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b160",
+    "tile": [
+      16,
+      -5
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 5,
+    "ll": [
+      35.712641,
+      139.79768
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b161",
+    "tile": [
+      4,
+      -14
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 5,
+    "ll": [
+      35.712159,
+      139.796912
+    ],
+    "floors": 2,
+    "rot_deg": -6.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b162",
+    "tile": [
+      12,
+      -12
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 12,
+    "d_m": 11,
+    "ll": [
+      35.712247,
+      139.79743
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b163",
+    "tile": [
+      1,
+      -4
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 20,
+    "d_m": 7,
+    "ll": [
+      35.712676,
+      139.79672
+    ],
+    "floors": 2,
+    "rot_deg": 86.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b164",
+    "tile": [
+      14,
+      -16
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 15,
+    "d_m": 12,
+    "ll": [
+      35.712013,
+      139.797575
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b165",
+    "tile": [
+      15,
+      -2
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 7,
+    "ll": [
+      35.712803,
+      139.79765
+    ],
+    "floors": 2,
+    "rot_deg": 172.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b166",
+    "tile": [
+      10,
+      -1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 7,
+    "ll": [
+      35.712863,
+      139.797315
+    ],
+    "floors": 2,
+    "rot_deg": 84.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b167",
+    "tile": [
+      9,
+      -14
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 16,
+    "d_m": 7,
+    "ll": [
+      35.712148,
+      139.797257
+    ],
+    "floors": 2,
+    "rot_deg": -3.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b168",
+    "tile": [
+      5,
+      -17
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 13,
+    "d_m": 11,
+    "ll": [
+      35.711978,
+      139.796975
+    ],
+    "floors": 2,
+    "rot_deg": -3.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b169",
+    "tile": [
+      16,
+      5
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 13,
+    "d_m": 12,
+    "ll": [
+      35.713146,
+      139.797738
+    ],
+    "floors": 2,
+    "rot_deg": 167.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b170",
+    "tile": [
+      3,
+      -4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 8,
+    "ll": [
+      35.712661,
+      139.796853
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b171",
+    "tile": [
+      1,
+      -13
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 15,
+    "d_m": 5,
+    "ll": [
+      35.712226,
+      139.79671
+    ],
+    "floors": 2,
+    "rot_deg": -3.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b172",
+    "tile": [
+      13,
+      0
+    ],
+    "w": 4,
+    "d": 1,
+    "w_m": 21,
+    "d_m": 8,
+    "ll": [
+      35.712909,
+      139.797527
+    ],
+    "floors": 2,
+    "rot_deg": 82.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b173",
+    "tile": [
+      -14,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.71233,
+      139.795718
+    ],
+    "floors": 2,
+    "rot_deg": 172.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b174",
+    "tile": [
+      14,
+      -14
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 17,
+    "d_m": 10,
+    "ll": [
+      35.712149,
+      139.797557
+    ],
+    "floors": 2,
+    "rot_deg": 176.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b175",
+    "tile": [
+      11,
+      -13
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 12,
+    "d_m": 10,
+    "ll": [
+      35.712182,
+      139.797366
+    ],
+    "floors": 2,
+    "rot_deg": -93.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b176",
+    "tile": [
+      -14,
+      -10
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 10,
+    "d_m": 10,
+    "ll": [
+      35.712372,
+      139.795742
+    ],
+    "floors": 2,
+    "rot_deg": -97.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "大黒家",
+    "tile": [
+      -16,
+      -3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 9,
+    "ll": [
+      35.712727,
+      139.79558
+    ],
+    "floors": 2,
+    "rot_deg": 261.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b178",
+    "tile": [
+      -18,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.712736,
+      139.795473
+    ],
+    "floors": 2,
+    "rot_deg": 169.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b179",
+    "tile": [
+      -18,
+      -2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.71278,
+      139.795475
+    ],
+    "floors": 2,
+    "rot_deg": -10.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b180",
+    "tile": [
+      16,
+      9
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 5,
+    "ll": [
+      35.713372,
+      139.797728
+    ],
+    "floors": 2,
+    "rot_deg": -102.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b181",
+    "tile": [
+      18,
+      10
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 4,
+    "ll": [
+      35.713429,
+      139.797821
+    ],
+    "floors": 2,
+    "rot_deg": 167.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b182",
+    "tile": [
+      16,
+      7
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 4,
+    "d_m": 4,
+    "ll": [
+      35.713299,
+      139.797729
+    ],
+    "floors": 2,
+    "rot_deg": 257.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b183",
+    "tile": [
+      16,
+      10
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.713451,
+      139.797727
+    ],
+    "floors": 2,
+    "rot_deg": -12.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b185",
+    "tile": [
+      15,
+      13
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.713574,
+      139.797668
+    ],
+    "floors": 2,
+    "rot_deg": 77.5,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b186",
+    "tile": [
+      16,
+      12
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.71356,
+      139.797725
+    ],
+    "floors": 2,
+    "rot_deg": 77.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b187",
+    "tile": [
+      17,
+      6
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 4,
+    "ll": [
+      35.713239,
+      139.797758
+    ],
+    "floors": 2,
+    "rot_deg": 167.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b188",
+    "tile": [
+      17,
+      8
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 15,
+    "d_m": 10,
+    "ll": [
+      35.71331,
+      139.797811
+    ],
+    "floors": 2,
+    "rot_deg": -102.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b189",
+    "tile": [
+      9,
+      2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.713013,
+      139.797252
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b190",
+    "tile": [
+      2,
+      6
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 3,
+    "ll": [
+      35.713235,
+      139.796781
+    ],
+    "floors": 2,
+    "rot_deg": -2.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b191",
+    "tile": [
+      9,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.71292,
+      139.797261
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b192",
+    "tile": [
+      1,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.712902,
+      139.796733
+    ],
+    "floors": 2,
+    "rot_deg": -7.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b193",
+    "tile": [
+      7,
+      4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.713141,
+      139.797112
+    ],
+    "floors": 2,
+    "rot_deg": -91.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b194",
+    "tile": [
+      2,
+      0
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 3,
+    "ll": [
+      35.712916,
+      139.796806
+    ],
+    "floors": 2,
+    "rot_deg": -97.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b195",
+    "tile": [
+      9,
+      1
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 5,
+    "ll": [
+      35.712972,
+      139.797248
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b197",
+    "tile": [
+      7,
+      3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 5,
+    "ll": [
+      35.713086,
+      139.797097
+    ],
+    "floors": 2,
+    "rot_deg": -1.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b198",
+    "tile": [
+      6,
+      6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.713237,
+      139.797056
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b200",
+    "tile": [
+      7,
+      2
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 11,
+    "d_m": 5,
+    "ll": [
+      35.713023,
+      139.797099
+    ],
+    "floors": 2,
+    "rot_deg": -7.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b201",
+    "tile": [
+      6,
+      8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 4,
+    "ll": [
+      35.713325,
+      139.797017
+    ],
+    "floors": 2,
+    "rot_deg": -92.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b202",
+    "tile": [
+      7,
+      6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 7,
+    "ll": [
+      35.713247,
+      139.797138
+    ],
+    "floors": 2,
+    "rot_deg": -2.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b204",
+    "tile": [
+      6,
+      10
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 6,
+    "ll": [
+      35.713464,
+      139.797048
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b205",
+    "tile": [
+      4,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 5,
+    "ll": [
+      35.713035,
+      139.796922
+    ],
+    "floors": 2,
+    "rot_deg": -1.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b206",
+    "tile": [
+      2,
+      3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 3,
+    "ll": [
+      35.713037,
+      139.796752
+    ],
+    "floors": 2,
+    "rot_deg": -2.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b207",
+    "tile": [
+      7,
+      0
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 3,
+    "ll": [
+      35.712874,
+      139.797122
+    ],
+    "floors": 2,
+    "rot_deg": -97.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b208",
+    "tile": [
+      8,
+      10
+    ],
+    "w": 3,
+    "d": 1,
+    "w_m": 16,
+    "d_m": 7,
+    "ll": [
+      35.713417,
+      139.797158
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b209",
+    "tile": [
+      5,
+      6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.713248,
+      139.796999
+    ],
+    "floors": 2,
+    "rot_deg": 87.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b210",
+    "tile": [
+      12,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.71304,
+      139.797421
+    ],
+    "floors": 2,
+    "rot_deg": 177.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b211",
+    "tile": [
+      7,
+      1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 4,
+    "ll": [
+      35.712966,
+      139.797115
+    ],
+    "floors": 2,
+    "rot_deg": 172.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b212",
+    "tile": [
+      4,
+      6
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 5,
+    "ll": [
+      35.713249,
+      139.796931
+    ],
+    "floors": 2,
+    "rot_deg": -92.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b213",
+    "tile": [
+      13,
+      2
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 5,
+    "ll": [
+      35.713008,
+      139.797529
+    ],
+    "floors": 2,
+    "rot_deg": 175.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b214",
+    "tile": [
+      3,
+      3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 5,
+    "ll": [
+      35.713083,
+      139.796834
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b215",
+    "tile": [
+      5,
+      11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 4,
+    "ll": [
+      35.71348,
+      139.796977
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b216",
+    "tile": [
+      9,
+      3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 6,
+    "ll": [
+      35.713073,
+      139.79727
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b217",
+    "tile": [
+      2,
+      3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 6,
+    "ll": [
+      35.713084,
+      139.796757
+    ],
+    "floors": 2,
+    "rot_deg": 177.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b218",
+    "tile": [
+      4,
+      11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 4,
+    "ll": [
+      35.713488,
+      139.796921
+    ],
+    "floors": 2,
+    "rot_deg": -92.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b219",
+    "tile": [
+      6,
+      0
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 6,
+    "ll": [
+      35.712903,
+      139.797062
+    ],
+    "floors": 2,
+    "rot_deg": -97.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b220",
+    "tile": [
+      3,
+      7
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.713252,
+      139.796878
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b221",
+    "tile": [
+      10,
+      3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 9,
+    "d_m": 4,
+    "ll": [
+      35.713065,
+      139.797331
+    ],
+    "floors": 2,
+    "rot_deg": -92.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b222",
+    "tile": [
+      8,
+      4
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 3,
+    "ll": [
+      35.713134,
+      139.797165
+    ],
+    "floors": 2,
+    "rot_deg": 268.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b223",
+    "tile": [
+      3,
+      11
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.713477,
+      139.796866
+    ],
+    "floors": 2,
+    "rot_deg": 87.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b224",
+    "tile": [
+      4,
+      5
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 8,
+    "ll": [
+      35.713151,
+      139.796909
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b225",
+    "tile": [
+      2,
+      11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 12,
+    "d_m": 8,
+    "ll": [
+      35.713478,
+      139.796803
+    ],
+    "floors": 2,
+    "rot_deg": 87.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b226",
+    "tile": [
+      3,
+      0
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 8,
+    "ll": [
+      35.712899,
+      139.796871
+    ],
+    "floors": 2,
+    "rot_deg": 82.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b227",
+    "tile": [
+      2,
+      5
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 5,
+    "ll": [
+      35.713169,
+      139.796775
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b228",
+    "tile": [
+      2,
+      7
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.713282,
+      139.796809
+    ],
+    "floors": 2,
+    "rot_deg": 177.1,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b229",
+    "tile": [
+      6,
+      4
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 6,
+    "ll": [
+      35.713107,
+      139.797047
+    ],
+    "floors": 2,
+    "rot_deg": 88.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b230",
+    "tile": [
+      3,
+      8
+    ],
+    "w": 4,
+    "d": 2,
+    "w_m": 22,
+    "d_m": 11,
+    "ll": [
+      35.713327,
+      139.796874
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b231",
+    "tile": [
+      2,
+      1
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 8,
+    "ll": [
+      35.712968,
+      139.796787
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b232",
+    "tile": [
+      6,
+      9
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 4,
+    "ll": [
+      35.713361,
+      139.797063
+    ],
+    "floors": 2,
+    "rot_deg": -2.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b233",
+    "tile": [
+      5,
+      1
+    ],
+    "w": 3,
+    "d": 2,
+    "w_m": 17,
+    "d_m": 13,
+    "ll": [
+      35.712945,
+      139.796959
+    ],
+    "floors": 2,
+    "rot_deg": 82.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b234",
+    "tile": [
+      -13,
+      -4
+    ],
+    "w": 5,
+    "d": 3,
+    "w_m": 29,
+    "d_m": 17,
+    "ll": [
+      35.712683,
+      139.795797
+    ],
+    "floors": 2,
+    "rot_deg": 82.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b235",
+    "tile": [
+      -9,
+      -3
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 13,
+    "d_m": 8,
+    "ll": [
+      35.712739,
+      139.796054
+    ],
+    "floors": 2,
+    "rot_deg": 84.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b236",
+    "tile": [
+      -4,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 7,
+    "d_m": 6,
+    "ll": [
+      35.712755,
+      139.796364
+    ],
+    "floors": 2,
+    "rot_deg": 84.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b237",
+    "tile": [
+      -8,
+      -3
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.712764,
+      139.796133
+    ],
+    "floors": 2,
+    "rot_deg": -94.6,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b238",
+    "tile": [
+      -18,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 14,
+    "d_m": 7,
+    "ll": [
+      35.71233,
+      139.795486
+    ],
+    "floors": 2,
+    "rot_deg": -9.4,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b239",
+    "tile": [
+      -14,
+      -10
+    ],
+    "w": 2,
+    "d": 2,
+    "w_m": 10,
+    "d_m": 10,
+    "ll": [
+      35.712372,
+      139.795742
+    ],
+    "floors": 2,
+    "rot_deg": 262.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b240",
+    "tile": [
+      -14,
+      -11
+    ],
+    "w": 2,
+    "d": 1,
+    "w_m": 10,
+    "d_m": 7,
+    "ll": [
+      35.71233,
+      139.795718
+    ],
+    "floors": 2,
+    "rot_deg": -7.8,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "浅草公会堂",
+    "tile": [
+      -19,
+      -7
+    ],
+    "w": 6,
+    "d": 6,
+    "w_m": 52,
+    "d_m": 48,
+    "ll": [
+      35.712532,
+      139.795392
+    ],
+    "floors": 2,
+    "rot_deg": 170.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b242",
+    "tile": [
+      -16,
+      -8
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 5,
+    "d_m": 3,
+    "ll": [
+      35.712467,
+      139.795564
+    ],
+    "floors": 2,
+    "rot_deg": 173.0,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b243",
+    "tile": [
+      -17,
+      -9
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 5,
+    "ll": [
+      35.712427,
+      139.795554
+    ],
+    "floors": 2,
+    "rot_deg": -7.7,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b244",
+    "tile": [
+      -16,
+      -10
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 8,
+    "d_m": 5,
+    "ll": [
+      35.712377,
+      139.795555
+    ],
+    "floors": 2,
+    "rot_deg": -8.3,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b245",
+    "tile": [
+      13,
+      17
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 4,
+    "ll": [
+      35.713824,
+      139.797494
+    ],
+    "floors": 2,
+    "rot_deg": 85.9,
+    "source": "osm:estimated",
+    "building": "yes"
+  },
+  {
+    "name": "b251",
+    "tile": [
+      12,
+      1
+    ],
+    "w": 1,
+    "d": 1,
+    "w_m": 6,
+    "d_m": 5,
+    "ll": [
+      35.712941,
+      139.79743
+    ],
+    "floors": 2,
+    "rot_deg": -8.2,
+    "source": "osm:estimated",
+    "building": "yes"
+  }
+]

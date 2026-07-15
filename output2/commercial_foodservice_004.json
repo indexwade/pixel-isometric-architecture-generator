@@ -1,0 +1,25 @@
+{
+  "id": "commercial_foodservice_004",
+  "type": "commercial",
+  "sector": {
+    "id": "commercial_foodservice",
+    "industry": "FoodService",
+    "label": "餐饮"
+  },
+  "level": 1,
+  "capacity": 3,
+  "capacityKind": "commercialCapacity",
+  "footprint": {
+    "width": 1,
+    "height": 1,
+    "tiles": 1
+  },
+  "floors": 2,
+  "location": {
+    "lat": 35.300164,
+    "lng": 138.933207
+  },
+  "sprite": "commercial_foodservice_004.png",
+  "facade": "commercial_foodservice_004_facade.jpg",
+  "createdAt": "2026-07-13T09:54:11.297Z"
+}

@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IsoPixel Forge — 点选街景 → 框选 → 像素建筑</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root{--bg:#0f1320;--panel:#171c2b;--edge:#2a3350;--txt:#d6deee;--dim:#8593b0;
+        --amber:#f3b23c;--teal:#4fd6c9;--err:#e5715f;--mono:ui-monospace,Consolas,monospace}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--txt);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header{height:48px;display:flex;align-items:center;gap:10px;padding:0 14px;
+    background:var(--panel);border-bottom:1px solid var(--edge)}
+  header b{color:var(--amber);font-family:var(--mono)}
+  header .hint{color:var(--dim);font-size:12px}
+  header input{background:#0e1220;border:1px solid var(--edge);color:var(--txt);
+    border-radius:6px;padding:5px 8px;font-family:var(--mono);font-size:11px;width:140px}
+  #map{position:absolute;top:48px;left:0;right:0;bottom:0}
+  .leaflet-container{background:#0a0d16}
+  #toast{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:1200;
+    background:rgba(23,28,43,.94);border:1px solid var(--edge);color:var(--txt);
+    padding:8px 14px;border-radius:8px;font-size:13px;display:none;max-width:80%;
+    box-shadow:0 6px 20px rgba(0,0,0,.4)}
+  #toast .err{color:var(--err)}
+  .btn{background:var(--amber);color:#111;border:none;border-radius:7px;padding:8px 12px;
+    font-weight:650;cursor:pointer;font-size:13px}
+  .btn.ghost{background:#0e1220;color:var(--txt);border:1px solid var(--edge);font-weight:500}
+  .btn:disabled{opacity:.4;cursor:default}
+  /* overlay */
+  .ov{position:fixed;inset:0;z-index:1000;background:#080b12;display:none;flex-direction:column}
+  .ov-head{height:46px;display:flex;align-items:center;gap:10px;padding:0 14px;
+    background:var(--panel);border-bottom:1px solid var(--edge);font-size:13px}
+  .ov-body{flex:1;display:flex;min-height:0}
+  .ov-pano{position:relative;flex:1;min-width:0;background:#000}
+  #pano{position:absolute;inset:0}
+  #panocatch{position:absolute;inset:0;z-index:5;cursor:crosshair;display:none}
+  .panobox{position:absolute;border:2px solid var(--amber);background:rgba(243,178,60,.15);
+    z-index:6;display:none;pointer-events:none}
+  .ov-hint{position:absolute;left:12px;bottom:12px;z-index:7;background:rgba(0,0,0,.6);
+    color:#fff;padding:6px 12px;border-radius:8px;font-size:12px}
+  .ov-side{width:340px;background:var(--panel);border-left:1px solid var(--edge);
+    overflow-y:auto;padding:14px}
+  .sec{font-family:var(--mono);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;
+    color:var(--dim);margin:14px 0 8px}
+  .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .ov-side input[type=number]{width:48px;background:#0e1220;border:1px solid var(--edge);
+    color:var(--txt);border-radius:5px;padding:4px 6px;font-size:12px;margin-left:3px}
+  .ov-side select,.ov-side input[type=text]{background:#0e1220;border:1px solid var(--edge);
+    color:var(--txt);border-radius:5px;padding:4px 6px;font-size:12px;margin-left:3px}
+  .ov-side input[type=text]{width:130px}
+  #hint{flex:1;background:#0e1220;border:1px solid var(--edge);color:var(--txt);
+    border-radius:6px;padding:7px 9px;font-size:12px;margin-top:8px}
+  canvas.thumb,img.thumb2{background:
+    conic-gradient(#3a3a3a 90deg,#2c2c2c 0 180deg,#3a3a3a 0 270deg,#2c2c2c 0) 0 0/16px 16px;
+    border:1px solid var(--edge);border-radius:8px;max-width:100%;image-rendering:pixelated;display:block}
+  img.thumb2{image-rendering:auto}
+  .status{font-size:12px;color:var(--dim);min-height:18px;margin-top:8px;line-height:1.5}
+  .status b{color:var(--teal)} .status .err{color:var(--err)}
+</style>
+</head>
+<body>
+<header>
+  <b>◧ IsoPixel Forge</b>
+  <span class="hint">点地图任意位置 → 打开街景 → 框选建筑 → 生成 → 确认/放弃</span>
+  <span style="margin-left:auto"></span>
+  <span class="hint">Maps</span><input id="mapsKey" placeholder="Maps key">
+  <span class="hint">Gemini</span><input id="gemKey" placeholder="Gemini key">
+</header>
+<div id="map"></div>
+<div id="toast"></div>
+
+<!-- interactive street view overlay -->
+<div class="ov" id="ov">
+  <div class="ov-head">
+    <span id="ovInfo">街景</span>
+    <span style="margin-left:auto"></span>
+    <button class="btn ghost" id="ovClose">关闭</button>
+  </div>
+  <div class="ov-body">
+    <div class="ov-pano">
+      <div id="pano"></div>
+      <div id="panocatch"></div>
+      <div class="panobox" id="panobox"></div>
+      <div class="ov-hint" id="ovHint">拖动看四周 · 滚轮缩放</div>
+    </div>
+    <div class="ov-side">
+      <div class="sec">保存文件夹（设一次，之后自动保存）</div>
+      <div class="row"><button class="btn ghost" id="dirBtn">设置保存文件夹</button>
+        <span id="dirName" style="color:var(--dim);font-size:11px">未设置 → 自动下载</span></div>
+      <div class="sec">1 · 框选建筑</div>
+      <button class="btn" id="boxBtn">框选建筑（在左侧拖一个框）</button>
+      <div class="sec">2 · 尺寸（可改）</div>
+      <div class="row" style="font-size:12px;color:var(--dim)">
+        <label>宽<input type="number" id="wIn" min="1" max="6" value="2"></label>
+        <label>深<input type="number" id="dIn" min="1" max="6" value="2"></label>
+        <label>层<input type="number" id="fIn" min="1" max="14" value="3"></label>
+      </div>
+      <div class="row" style="font-size:12px;color:var(--dim);margin-top:6px">
+        <label>每格像素<input type="number" id="tileIn" min="8" max="256" value="64"></label>
+        <span style="color:var(--dim)">输出尺寸 ∝ 占地（对齐游戏 tile）</span>
+      </div>
+      <div class="sec">3 · 属性（写入精灵说明 .json）</div>
+      <div class="row" style="font-size:12px;color:var(--dim)">
+        <label>类型<select id="typeIn">
+          <option value="residential">住宅 residential</option>
+          <option value="commercial">商业 commercial</option>
+          <option value="industrial">工业 industrial</option>
+          <option value="office">办公 office</option>
+        </select></label>
+      </div>
+      <div class="row" id="sectorWrap" style="font-size:12px;color:var(--dim);margin-top:6px;display:none">
+        <label>行业<select id="sectorIn"></select></label>
+      </div>
+      <div class="row" style="font-size:12px;color:var(--dim);margin-top:6px">
+        <label><span id="capLabel">容纳</span><input type="number" id="capIn" min="0" value="20"></label>
+        <label>等级<input type="number" id="lvlIn" min="1" max="9" value="1"></label>
+      </div>
+      <div class="row" style="font-size:12px;color:var(--dim);margin-top:6px">
+        编号（自动）<span id="idOut" style="color:var(--txt);font-family:var(--mono);margin-left:4px">保存时生成</span>
+      </div>
+      <input id="hint" placeholder="可选：补充描述（留空全靠照片）">
+      <button class="btn" id="genBtn" style="margin-top:10px" disabled>4 · 生成选中建筑</button>
+      <div class="status" id="status"></div>
+      <div class="sec">选中的立面</div>
+      <img id="svimg" class="thumb2" alt="framed facade">
+      <div class="sec">灰模底图（几何）</div>
+      <canvas id="baseCv" class="thumb" width="10" height="10"></canvas>
+      <div class="sec">成品 sprite</div>
+      <canvas id="outCv" class="thumb" width="10" height="10"></canvas>
+      <div class="row" id="confirmRow" style="display:none;margin-top:12px">
+        <button class="btn ghost" id="dropBtn">✗ 删除刚保存的这张</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+/* ---------- keys ---------- */
+const K={maps:"AIzaSyCdWSEUrggNaCyWPOOit2umpYRp1jRYvPw",gem:"AQ.Ab8RN6KMaofKq32fvlVCIto0jjh9J-dyNv8BQitc5cuIdxF4Rw"};
+const mapsKeyEl=document.getElementById('mapsKey'), gemKeyEl=document.getElementById('gemKey');
+mapsKeyEl.value=localStorage.mapsKey||K.maps; gemKeyEl.value=localStorage.gemKey||K.gem;
+mapsKeyEl.onchange=()=>localStorage.mapsKey=mapsKeyEl.value;
+gemKeyEl.onchange=()=>localStorage.gemKey=gemKeyEl.value;
+const MAPS=()=>mapsKeyEl.value.trim(), GEM=()=>gemKeyEl.value.trim();
+const $=id=>document.getElementById(id);
+function toast(h,ms){const t=$('toast');t.innerHTML=h;t.style.display='block';clearTimeout(t._t);if(ms)t._t=setTimeout(()=>t.style.display='none',ms);}
+function setStatus(h){$('status').innerHTML=h;}
+
+/* ---------- leaflet pick map ---------- */
+const map=L.map('map').setView([35.7118,139.7966],18);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:20,attribution:'© OpenStreetMap'}).addTo(map);
+let pin=null;
+map.on('click',e=>{ if(pin)pin.setLatLng(e.latlng); else pin=L.marker(e.latlng).addTo(map); openPano(e.latlng); });
+toast('点地图上任意位置，打开可交互街景',4000);
+
+/* ---------- google maps js (street view panorama) ---------- */
+let gmapsReady=null;
+function loadGMaps(){
+  if(gmapsReady) return gmapsReady;
+  gmapsReady=new Promise((res,rej)=>{
+    if(window.google&&google.maps&&google.maps.StreetViewPanorama) return res();
+    window.__cb=()=>res();
+    const s=document.createElement('script');
+    s.src=`https://maps.googleapis.com/maps/api/js?key=${MAPS()}&callback=__cb`;
+    s.async=true; s.onerror=()=>rej(new Error('Maps JS 加载失败'));
+    document.head.appendChild(s);
+  });
+  return gmapsReady;
+}
+
+/* ---------- forge grey massing (JS) ---------- */
+const HW=16,HH=8,FLOOR=17,PAD=3;
+function renderBase(W,D,F){
+  const H=F*FLOOR,M=0;   // no empty ground margin -> building fills the tile
+  const cand=[[-M,-M,0],[W+M,-M,0],[W+M,D+M,0],[-M,D+M,0],[0,0,H],[W,0,H],[W,D,H],[0,D,H]];
+  const xs=cand.map(p=>(p[0]-p[1])*HW),ys=cand.map(p=>(p[0]+p[1])*HH-p[2]);
+  const ox=Math.round(-Math.min(...xs)+PAD),oy=Math.round(-Math.min(...ys)+PAD);
+  const w=Math.ceil(Math.max(...xs)-Math.min(...xs))+PAD*2,h=Math.ceil(Math.max(...ys)-Math.min(...ys))+PAD*2;
+  const cv=document.createElement('canvas');cv.width=w;cv.height=h;const c=cv.getContext('2d');
+  const P=(gx,gy,gz)=>[ox+(gx-gy)*HW,oy+(gx+gy)*HH-gz];
+  const quad=(a,b,cc,d,col)=>{c.fillStyle=col;c.beginPath();c.moveTo(...P(...a));c.lineTo(...P(...b));c.lineTo(...P(...cc));c.lineTo(...P(...d));c.closePath();c.fill();};
+  quad([-M,-M,0],[W+M,-M,0],[W+M,D+M,0],[-M,D+M,0],'#6f7684');
+  quad([W,0,0],[W,D,0],[W,D,H],[W,0,H],'#c9ccd3');
+  quad([0,D,0],[W,D,0],[W,D,H],[0,D,H],'#9aa0ab');
+  for(let f=0;f<F;f++){const z0=f*FLOOR+5,z1=f*FLOOR+FLOOR-5;
+    for(const [fc,span] of [['R',D],['L',W]]){const nn=Math.max(1,Math.round(span));
+      for(let k=0;k<nn;k++){const u0=(k+0.3)/nn*span,u1=(k+0.7)/nn*span;const col=fc==='R'?'#dfe2e8':'#b4bac6';
+        if(fc==='R')quad([W,u0,z0],[W,u1,z0],[W,u1,z1],[W,u0,z1],col);else quad([u0,D,z0],[u1,D,z0],[u1,D,z1],[u0,D,z1],col);}}}
+  quad([0,0,H],[W,0,H],[W,D,H],[0,D,H],'#d7dae1');
+  return cv;
+}
+const cvB64=cv=>cv.toDataURL('image/png').split(',')[1];
+function loadImg(url){return new Promise((res,rej)=>{const i=new Image();i.crossOrigin='anonymous';i.onload=()=>res(i);i.onerror=rej;i.src=url;});}
+
+/* ---------- overlay / panorama state ---------- */
+let pano=null, CUR=null, dirHandle=null;
+const counters=JSON.parse(localStorage.isoCounters||'{}');   // per-prefix, persisted -> never collide
+function nextId(prefix){ counters[prefix]=(counters[prefix]||0)+1; localStorage.isoCounters=JSON.stringify(counters);
+  return `${prefix}_${String(counters[prefix]).padStart(3,'0')}`; }
+setTimeout(()=>{ $('typeIn').onchange=onTypeChange; onTypeChange(); },0);
+
+/* ---------- industry sectors (from building-industry-art-table) ---------- */
+const SECTORS={
+  residential:[],   // 住宅：不分行业，只用容量细分
+  commercial:[
+    {v:'commercial_retail',ind:'Retail',label:'零售',art:'shop, supermarket, department store, convenience store, display windows, signage, rear loading door'},
+    {v:'commercial_foodservice',ind:'FoodService',label:'餐饮',art:'restaurant / cafe / bakery / canteen, outdoor seating, kitchen exhaust vents, food signage'},
+    {v:'commercial_leisure_entertainment',ind:'Entertainment',label:'休闲娱乐',art:'hotel / bar / cinema / gym / arcade, neon signs, wide entrance, parking area'},
+    {v:'commercial_filmmedia',ind:'FilmMedia',label:'影视传媒',art:'film studio / media building, antennas, camera gear, soundstage, set-storage shed'},
+    {v:'commercial_logistics',ind:'LogisticsServices',label:'物流服务',art:'courier depot, distribution center, truck loading dock, roller shutters, cargo staging'},
+  ],
+  industrial:[
+    {v:'industrial_traditional_manufacturing',ind:'LightManufacturing',label:'轻型制造',art:'small workshop / assembly plant, sawtooth roof, roller shutter, parts crates, small chimney'},
+    {v:'industrial_equipment_manufacturing',ind:'LightManufacturing',label:'设备制造',art:'large-span factory hall, gantry crane, machinery assembly line, heavy loading platform, equipment yard'},
+    {v:'industrial_high_tech_manufacturing',ind:'Electronics',label:'高科技制造',art:'clean-room factory, chip/electronics plant, enclosed pipework, cooling units, few chimneys, server rooms'},
+    {v:'industrial_mining',ind:'Mining',label:'采矿',art:'mine shaft / open pit, conveyor belts, crusher, mine carts, spoil heaps, dust equipment'},
+    {v:'industrial_construction_materials',ind:'ConstructionMaterials',label:'建筑材料',art:'cement / steel / brick plant, silos, material stockpiles, long conveyors'},
+    {v:'industrial_chemicals',ind:'Chemicals',label:'化工',art:'reactor & storage tanks, dense pipes, cooling towers, flare stack, safety bunding, buffer distance'},
+    {v:'industrial_food_processing',ind:'FoodProcessing',label:'食品加工',art:'food plant, processing halls, cold storage, silos, refrigerated truck dock, hygienic zoning'},
+    {v:'industrial_civil_engineering',ind:'CivilEngineering',label:'土木工程',art:'contractor yard, construction vehicles, precast parts, scaffolding, temporary site office, material sheds'},
+  ],
+  office:[
+    {v:'office_professional_services',ind:'OfficeServices',label:'专业服务',art:'ordinary office tower / coworking, law or accounting firm, dense window grid, commuter entrance'},
+    {v:'office_banking',ind:'Banking',label:'银行金融',art:'bank HQ / branch, insurance or securities building, grand lobby, vault-like mass, sober corporate identity'},
+    {v:'office_real_estate',ind:'RealEstateDevelopment',label:'房地产开发',art:'developer HQ, sales center, model showroom, project billboards, design meeting spaces'},
+    {v:'office_civil_engineering',ind:'CivilEngineering',label:'土木工程与承包',art:'engineering firm office plus equipment yard, work vehicles, material samples, precast parts'},
+    {v:'office_logistics',ind:'LogisticsServices',label:'物流管理',art:'dispatch center, logistics HQ, freight info screens, a few docks, truck gate'},
+    {v:'office_university',ind:'University',label:'大学与科研',art:'teaching & research buildings, library, campus courtyard, labs, auditorium, gate'},
+    {v:'office_filmmedia',ind:'FilmMedia',label:'影视传媒办公',art:'TV station / ad agency / post-production building, studio annex, antennas, brand wall'},
+  ],
+};
+function onTypeChange(){
+  const t=$('typeIn').value, secs=SECTORS[t]||[];
+  const wrap=$('sectorWrap');
+  if(!secs.length){ wrap.style.display='none'; }
+  else { wrap.style.display='flex';
+    $('sectorIn').innerHTML=secs.map(s=>`<option value="${s.v}">${s.label} · ${s.ind}</option>`).join(''); }
+  $('capLabel').textContent = t==='office'?'岗位':(t==='residential'?'容纳':'容量');
+}
+async function openPano(latlng){
+  $('ov').style.display='flex';
+  resetResult(); $('genBtn').disabled=true; $('svimg').style.display='none';
+  $('ovInfo').textContent=`街景 @ ${latlng.lat.toFixed(5)}, ${latlng.lng.toFixed(5)}`;
+  setStatus('加载街景全景…');
+  try{ await loadGMaps(); }
+  catch(e){ setStatus('<span class="err">Maps JS 加载失败：请在 Google Cloud 为该 key 启用「Maps JavaScript API」</span>'); return; }
+  const sv=new google.maps.StreetViewService();
+  sv.getPanorama({location:latlng,radius:60,source:'outdoor'},(data,status)=>{
+    if(status!=='OK'){ setStatus('<span class="err">该位置无街景（'+status+'），换个点</span>'); return; }
+    const loc=data.location.latLng;
+    // aim initial heading from pano toward the clicked point
+    const h=bearing([loc.lat(),loc.lng()],[latlng.lat,latlng.lng]);
+    if(!pano){ pano=new google.maps.StreetViewPanorama($('pano'),
+      {pano:data.location.pano,pov:{heading:h,pitch:2},zoom:1,
+       addressControl:false,fullscreenControl:false,motionTracking:false,showRoadLabels:false}); }
+    else { pano.setPano(data.location.pano); pano.setPov({heading:h,pitch:2}); pano.setZoom(1); }
+    CUR={ll:[latlng.lat,latlng.lng]};
+    setStatus('拖动全景对准建筑，点「框选建筑」后在画面里拖一个框。');
+  });
+}
+function bearing(a,b){const la1=a[0]*Math.PI/180,la2=b[0]*Math.PI/180,dl=(b[1]-a[1])*Math.PI/180;
+  const y=Math.sin(dl)*Math.cos(la2),x=Math.cos(la1)*Math.sin(la2)-Math.sin(la1)*Math.cos(la2)*Math.cos(dl);
+  return (Math.atan2(y,x)*180/Math.PI+360)%360;}
+$('ovClose').onclick=()=>{ $('ov').style.display='none'; };
+
+/* ---------- box select on the panorama ---------- */
+let boxing=false, bstart=null;
+$('boxBtn').onclick=()=>{ boxing=true; $('panocatch').style.display='block';
+  $('ovHint').textContent='在画面里按住拖一个框，框住要生成的那栋楼'; toast('框选：在街景里拖一个矩形',3000); };
+const catchEl=$('panocatch'), boxEl=$('panobox');
+catchEl.addEventListener('mousedown',e=>{ if(!boxing)return; const r=catchEl.getBoundingClientRect();
+  bstart={x:e.clientX-r.left,y:e.clientY-r.top};
+  Object.assign(boxEl.style,{display:'block',left:bstart.x+'px',top:bstart.y+'px',width:'0',height:'0'}); });
+catchEl.addEventListener('mousemove',e=>{ if(!boxing||!bstart)return; const r=catchEl.getBoundingClientRect();
+  const x=e.clientX-r.left,y=e.clientY-r.top;
+  Object.assign(boxEl.style,{left:Math.min(bstart.x,x)+'px',top:Math.min(bstart.y,y)+'px',
+    width:Math.abs(x-bstart.x)+'px',height:Math.abs(y-bstart.y)+'px'}); });
+catchEl.addEventListener('mouseup',async e=>{ if(!boxing||!bstart)return;
+  const r=catchEl.getBoundingClientRect(); const x=e.clientX-r.left,y=e.clientY-r.top;
+  const bx=Math.min(bstart.x,x),by=Math.min(bstart.y,y),bw=Math.abs(x-bstart.x),bh=Math.abs(y-bstart.y);
+  boxing=false; bstart=null; catchEl.style.display='none'; $('ovHint').textContent='拖动看四周 · 滚轮缩放';
+  if(bw<12||bh<12){ toast('框太小了，重新点「框选建筑」再拖大一点',3000); return; }
+  await captureBox(r.width,r.height,bx,by,bw,bh);
+});
+async function captureBox(W,H,bx,by,bw,bh){
+  setStatus('按框选视角取街景…');
+  const pov=pano.getPov(), zoom=pov.zoom||1;
+  const hFov=180/Math.pow(2,zoom), vFov=hFov*H/W;
+  const cx=bx+bw/2, cy=by+bh/2;
+  const heading=pov.heading+((cx-W/2)/W)*hFov;
+  const pitch=Math.max(-30,Math.min(30, pov.pitch-((cy-H/2)/H)*vFov));
+  const fov=Math.max(15,Math.min(110,(bw/W)*hFov*1.05));
+  const url=`https://maps.googleapis.com/maps/api/streetview?size=640x640&pano=${pano.getPano()}`+
+            `&heading=${heading.toFixed(1)}&pitch=${pitch.toFixed(1)}&fov=${fov.toFixed(1)}&key=${MAPS()}`;
+  try{
+    const img=await loadImg(url);
+    const cv=document.createElement('canvas');cv.width=640;cv.height=640;cv.getContext('2d').drawImage(img,0,0);
+    CUR.facadeB64=cv.toDataURL('image/jpeg',.92).split(',')[1];
+    CUR.facadeUrl=url;
+    $('svimg').src=url; $('svimg').style.display='block';
+    $('genBtn').disabled=false;
+    setStatus('已取景 ✓ 调宽/深/层后点「生成选中建筑」。');
+  }catch(e){ setStatus('<span class="err">取景失败：'+e.message+'</span>'); }
+}
+
+/* ---------- gemini ---------- */
+function buildPrompt(hint,type,sectorArt){return `Repaint the attached images as ONE isometric pixel-art building sprite.
+STYLE: late-1990s city-builder pixel art (SimCity 2000 / RollerCoaster Tycoon / TheoTown). Strict 2:1 dimetric ISOMETRIC ORTHOGRAPHIC projection - never perspective. Hard-edged pixels, NO anti-aliasing, cohesive limited palette, 1px dark keyline on the silhouette. Lighting from UPPER-RIGHT baked in, no cast shadows. The building must FILL ~92% of the frame and sit directly on its own footprint - only a 1px ground edge, MINIMISE empty ground/margin around it (no wide empty tile base). Centered. Background: SOLID FLAT pure magenta #FF00FF (no checkerboard, no scenery - it will be keyed out).
+CONDITION: image 1 is a plain grey 3D massing render = exact ground truth for silhouette, footprint, floor count, camera angle and lighting; keep that shape/alignment, only turn it into detailed pixel art. Image 2 is the real street photo = source of real colours, materials, storefront and signage.
+SUBJECT: Reproduce the building in photo 2 faithfully - real floors, roof shape, wall material & colour, ground-floor storefront and signage. Render ONLY the central building, not neighbours.${type?' It is a '+type+' building.':''}${sectorArt?' Emphasise typical elements for this use: '+sectorArt+'.':''}${hint?' '+hint:''}
+OUTPUT: chunky native ~160px pixel-art look. AVOID: photorealism, 3D-render look, gradients, soft shadows, blur, anti-aliasing, perspective, people, cars, trees, neighbouring buildings, sky, roads, power lines, watermarks.`;}
+async function gemini(prompt,baseB64,facadeB64){
+  const parts=[{text:prompt},{inlineData:{mimeType:'image/png',data:baseB64}}];
+  if(facadeB64) parts.push({inlineData:{mimeType:'image/jpeg',data:facadeB64}});
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-image:generateContent?key=${GEM()}`,
+    {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({contents:[{parts}],generationConfig:{responseModalities:["IMAGE"]}})});
+  const d=await r.json();
+  if(!r.ok) throw new Error((d.error&&d.error.message)||('HTTP '+r.status));
+  for(const c of (d.candidates||[]))for(const p of (c.content?.parts||[])){const im=p.inlineData||p.inline_data;if(im)return im.data;}
+  throw new Error('未返回图像（可能触发安全过滤）');
+}
+async function postprocess(rawB64,Wt,Dt){
+  const img=await loadImg('data:image/png;base64,'+rawB64), W=img.width,H=img.height;
+  const cv=document.createElement('canvas');cv.width=W;cv.height=H;const c=cv.getContext('2d');
+  c.drawImage(img,0,0);const id=c.getImageData(0,0,W,H),D=id.data;
+  // sampled bg colour (corners)
+  const cor=[[2,2],[W-3,2],[2,H-3],[W-3,H-3]].map(([x,y])=>{const i=(y*W+x)*4;return[D[i],D[i+1],D[i+2]];});
+  const bg=[0,1,2].map(k=>Math.round(cor.reduce((s,c2)=>s+c2[k],0)/4));
+  // flood-fill from the 4 borders: only clear bg CONNECTED to the edge, within tolerance.
+  // -> interior building pixels of a similar colour are preserved (fixes "扣掉一部分").
+  const t2=115*115, vis=new Uint8Array(W*H), st=[];
+  const seed=(x,y)=>{const i=y*W+x; if(!vis[i]){vis[i]=1;st.push(i);}};
+  for(let x=0;x<W;x++){seed(x,0);seed(x,H-1);} for(let y=0;y<H;y++){seed(0,y);seed(W-1,y);}
+  while(st.length){ const i=st.pop(),p=i*4;
+    const dr=D[p]-bg[0],dg=D[p+1]-bg[1],db=D[p+2]-bg[2];
+    if(dr*dr+dg*dg+db*db<t2){ D[p+3]=0; const x=i%W,y=(i/W)|0;
+      if(x>0&&!vis[i-1]){vis[i-1]=1;st.push(i-1);}
+      if(x<W-1&&!vis[i+1]){vis[i+1]=1;st.push(i+1);}
+      if(y>0&&!vis[i-W]){vis[i-W]=1;st.push(i-W);}
+      if(y<H-1&&!vis[i+W]){vis[i+W]=1;st.push(i+W);} }
+  }
+  c.putImageData(id,0,0);
+  // trim to the building's opaque bounding box
+  let x0=W,y0=H,x1=0,y1=0,any=false;
+  for(let y=0;y<H;y++)for(let x=0;x<W;x++){ if(D[(y*W+x)*4+3]>128){any=true;
+    if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y;} }
+  if(!any){x0=0;y0=0;x1=W-1;y1=H-1;}
+  const bw=x1-x0+1, bh=y1-y0+1;
+  // footprint-proportional native size: width ∝ (W+D) tiles at PPT px per tile
+  const PPT=Math.max(8,+($('tileIn').value)||64);
+  const targetW=Math.max(16,Math.round((Wt+Dt)*(PPT/2)));
+  const k=targetW/bw, targetH=Math.max(16,Math.round(bh*k));
+  const s=document.createElement('canvas');s.width=targetW;s.height=targetH;
+  const sc=s.getContext('2d');sc.imageSmoothingEnabled=true;
+  sc.drawImage(cv,x0,y0,bw,bh,0,0,targetW,targetH);
+  const sid=sc.getImageData(0,0,targetW,targetH),SD=sid.data;
+  for(let i=0;i<SD.length;i+=4)SD[i+3]=SD[i+3]>110?255:0;   // harden alpha
+  sc.putImageData(sid,0,0);return s;
+}
+
+/* ---------- generate / confirm / discard ---------- */
+function resetResult(){ $('confirmRow').style.display='none';
+  $('outCv').getContext('2d').clearRect(0,0,1e4,1e4); $('outCv').width=10; $('outCv').height=10; if(CUR)CUR.sprite=null; }
+$('genBtn').onclick=async()=>{
+  if(!CUR||!CUR.facadeB64){ toast('先「框选建筑」',2500); return; }
+  const W=Math.max(1,+$('wIn').value||2),D=Math.max(1,+$('dIn').value||2),F=Math.max(1,+$('fIn').value||3);
+  const type=$('typeIn').value, cap=Math.max(0,+$('capIn').value||0), lvl=Math.max(1,+$('lvlIn').value||1);
+  const secs=SECTORS[type]||[]; let sector=null;
+  if(secs.length) sector=secs.find(s=>s.v===$('sectorIn').value)||secs[0];
+  const capKind = type==='residential'?'populationCapacity':type==='commercial'?'commercialCapacity':
+                  type==='industrial'?'industrialCapacity':'jobs';
+  Object.assign(CUR,{W,D,F,type,cap,lvl,sector,capKind});
+  const base=renderBase(W,D,F);
+  const bcv=$('baseCv'),bc=bcv.getContext('2d');bcv.width=base.width*3;bcv.height=base.height*3;
+  bc.imageSmoothingEnabled=false;bc.drawImage(base,0,0,bcv.width,bcv.height);
+  $('genBtn').disabled=true; resetResult(); setStatus('生成中（约 10-30 秒）…');
+  try{
+    const raw=await gemini(buildPrompt($('hint').value.trim(),type,sector&&sector.art),cvB64(base),CUR.facadeB64);
+    setStatus('抠图 + 像素化…');
+    const sprite=await postprocess(raw,W,D);   // footprint-proportional native sprite
+    const oc=$('outCv');
+    const dz=Math.max(1,Math.round(240/Math.max(sprite.width,sprite.height)));  // scale up only for preview
+    oc.width=sprite.width*dz;oc.height=sprite.height*dz;
+    const octx=oc.getContext('2d');octx.imageSmoothingEnabled=false;octx.drawImage(sprite,0,0,oc.width,oc.height);
+    CUR.sprite=sprite;
+    setStatus('已生成，正在自动保存…');
+    await autoSave();
+  }catch(e){ setStatus('<span class="err">生成失败：'+e.message+'</span>'); }
+  $('genBtn').disabled=false;
+};
+// pick save folder once; reused silently for every later save
+$('dirBtn').onclick=async()=>{
+  if(!window.showDirectoryPicker){
+    toast('此环境不支持选目录（多为 file:// 打开），将自动下载到"下载"文件夹。想直接写文件夹请用 http://localhost 打开。',6000); return; }
+  try{ dirHandle=await window.showDirectoryPicker({mode:'readwrite'});
+    $('dirName').textContent='→ '+dirHandle.name+'（自动保存）'; toast('保存文件夹：'+dirHandle.name,3000);
+  }catch(e){}
+};
+async function writeFile(name,blob){
+  if(dirHandle){
+    const fh=await dirHandle.getFileHandle(name,{create:true});
+    const w=await fh.createWritable(); await w.write(blob); await w.close();
+    return '文件夹「'+dirHandle.name+'」';
+  }
+  const a=document.createElement('a');a.download=name;a.href=URL.createObjectURL(blob);a.click();
+  return '下载文件夹';
+}
+async function autoSave(){
+  CUR.id=nextId(CUR.sector?CUR.sector.v:CUR.type);   // fully auto id
+  $('idOut').textContent=CUR.id;
+  const base=CUR.id.replace(/[^\w.-]/g,'_');
+  CUR.savedNames=[];
+  try{
+    // 1) sprite png
+    const sb=await new Promise(r=>CUR.sprite.toBlob(r,'image/png'));
+    const where=await writeFile(base+'.png',sb); CUR.savedNames.push(base+'.png');
+    // 2) sprite spec .json (容纳/占地/编号/等级/类型/层数/坐标)
+    const meta={
+      id:CUR.id, type:CUR.type,
+      sector: CUR.sector?{id:CUR.sector.v, industry:CUR.sector.ind, label:CUR.sector.label}:null,
+      level:CUR.lvl, capacity:CUR.cap, capacityKind:CUR.capKind,
+      footprint:{width:CUR.W, height:CUR.D, tiles:CUR.W*CUR.D}, floors:CUR.F,
+      pixel:{width:CUR.sprite.width, height:CUR.sprite.height, perTile:Math.max(8,+($('tileIn').value)||64)},
+      location:{lat:+CUR.ll[0].toFixed(6), lng:+CUR.ll[1].toFixed(6)},
+      sprite:base+'.png', facade:base+'_facade.jpg', createdAt:new Date().toISOString()
+    };
+    await writeFile(base+'.json', new Blob([JSON.stringify(meta,null,2)],{type:'application/json'}));
+    CUR.savedNames.push(base+'.json');
+    // 3) source facade for reference
+    try{ const fb=await(await fetch('data:image/jpeg;base64,'+CUR.facadeB64)).blob();
+         await writeFile(base+'_facade.jpg',fb); CUR.savedNames.push(base+'_facade.jpg'); }catch(_){}
+    $('confirmRow').style.display='flex';
+    setStatus(`<b>已保存</b> ${base}.png + .json 到 ${where}<br>`+
+      `${CUR.type}${CUR.sector?' / '+CUR.sector.label:''} · ${CUR.capKind} ${CUR.cap} · Lv${CUR.lvl} · 占地 ${CUR.W}×${CUR.D} · ${CUR.F}层`);
+    toast('✓ 已保存 '+base+'（含说明 .json）',3800);
+  }catch(e){ setStatus('<span class="err">保存失败：'+e.message+'</span>（点「设置保存文件夹」重设）'); }
+}
+$('dropBtn').onclick=async()=>{   // delete the just-saved file(s)
+  if(dirHandle&&CUR&&CUR.savedNames){ for(const n of CUR.savedNames){ try{await dirHandle.removeEntry(n);}catch(_){}}}
+  resetResult(); $('confirmRow').style.display='none';
+  setStatus('已删除刚保存的这张。可重新框选或调整尺寸再生成。');
+};
+</script>
+</body>
+</html>

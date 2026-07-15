@@ -1,0 +1,25 @@
+{
+  "id": "industrial_equipment_manufacturing_066",
+  "type": "industrial",
+  "sector": {
+    "id": "industrial_high_tech_manufacturing",
+    "industry": "Electronics",
+    "label": "高科技制造"
+  },
+  "level": 2,
+  "capacity": 50,
+  "capacityKind": "industrialCapacity",
+  "footprint": {
+    "width": 3,
+    "height": 3,
+    "tiles": 9
+  },
+  "floors": 4,
+  "location": {
+    "lat": 35.608708,
+    "lng": 139.747167
+  },
+  "sprite": "industrial_equipment_manufacturing_066.png",
+  "facade": "industrial_equipment_manufacturing_066_facade.jpg",
+  "createdAt": "2026-07-13T09:28:35.980Z"
+}
